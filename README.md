@@ -1,16 +1,123 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+# ☕ Morrow Coffee & Goods
 
-Currently, two official plugins are available:
+A modern, responsive cafe store frontend built with React and Vite. Discover specialty coffee, tea and brewing essentials through a clean and elegant shopping experience.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Live Demo
 
-## React Compiler
+**Website:** https://shopi-cafe-store.vercel.app
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Desktop Preview
 
-## Expanding the Oxlint configuration
+<p align="center">
+  <img src="./screenshots/home-desktop.webp" width="49%" alt="Home page" />
+  <img src="./screenshots/menu-desktop.webp" width="49%" alt="Menu page" />
+</p>
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+<p align="center">
+  <img src="./screenshots/product-details-desktop.webp" width="49%" alt="Product details page" />
+  <img src="./screenshots/contact-desktop.webp" width="49%" alt="Contact page" />
+</p>
+
+## Mobile Preview
+
+<p align="center">
+  <img src="./screenshots/wishlist-mobile.webp" width="24%" alt="Mobile wishlist" />
+  <img src="./screenshots/cart-mobile.webp" width="24%" alt="Mobile cart" />
+  <img src="./screenshots/categories-mobile.webp" width="24%" alt="Mobile categories" />
+  <img src="./screenshots/order-success-mobile.webp" width="24%" alt="Mobile order confirmation" />
+</p>
+
+## Features
+
+- Responsive design for desktop, tablet and mobile.
+- Product browsing and category filtering.
+- Live product search and sorting.
+- Dynamic product detail pages.
+- Add to cart and quantity management.
+- Wishlist functionality.
+- Cart and wishlist persistence using localStorage.
+- Checkout form with validation.
+- Frontend demo order confirmation.
+- Responsive mobile navigation.
+- Contact form with validation.
+- Reusable React components.
+- Interactive feedback and notifications.
+
+## Tech Stack
+
+- React
+- Vite
+- React Router DOM
+- JavaScript
+- CSS
+- Lucide React
+- Browser localStorage
+
+## Project Structure
+
+```text
+shopi/
+├── public/
+├── screenshots/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── context/
+│   ├── data/
+│   ├── hooks/
+│   ├── pages/
+│   ├── utils/
+│   ├── App.jsx
+│   ├── App.css
+│   └── main.jsx
+├── index.html
+├── package.json
+└── vercel.json
+```
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/ajay12aj/shopi-cafe-store.git
+```
+
+Navigate to the project:
+
+```bash
+cd shopi-cafe-store
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start development server:
+
+```bash
+npm run dev
+```
+
+Build for production:
+
+```bash
+npm run build
+```
+
+## Deployment
+
+Deployed using Vercel.
+
+## Project Note
+
+This is a frontend-only demonstration project. Checkout and order placement are simulated. No real payment gateway, backend or database is connected.
+
+## Author
+
+Ajay Vishwakarma
+
+GitHub: https://github.com/ajay12aj
